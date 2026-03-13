@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+*.log
+venv/
+.venv/
+.DS_Store
+*.parquet
+data/
+out/
+chains_parquet/

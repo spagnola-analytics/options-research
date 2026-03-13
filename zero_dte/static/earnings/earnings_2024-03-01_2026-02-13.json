@@ -1,0 +1,692 @@
+[
+  {
+    "ticker": "AAPL",
+    "filing_date": "2026-01-30",
+    "period": "Q1",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "AAPL",
+    "filing_date": "2025-08-01",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AAPL",
+    "filing_date": "2025-05-02",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AAPL",
+    "filing_date": "2025-01-31",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AAPL",
+    "filing_date": "2024-08-02",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "AAPL",
+    "filing_date": "2024-05-03",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "MSFT",
+    "filing_date": "2026-01-28",
+    "period": "Q2",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "MSFT",
+    "filing_date": "2025-10-29",
+    "period": "Q1",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "MSFT",
+    "filing_date": "2025-04-30",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "MSFT",
+    "filing_date": "2024-10-30",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "MSFT",
+    "filing_date": "2024-04-25",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "NVDA",
+    "filing_date": "2025-11-19",
+    "period": "Q3",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "NVDA",
+    "filing_date": "2025-08-27",
+    "period": "Q2",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "NVDA",
+    "filing_date": "2025-05-28",
+    "period": "Q1",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "NVDA",
+    "filing_date": "2024-08-28",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "NVDA",
+    "filing_date": "2024-05-29",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AMZN",
+    "filing_date": "2025-10-31",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AMZN",
+    "filing_date": "2025-08-01",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AMZN",
+    "filing_date": "2025-05-02",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AMZN",
+    "filing_date": "2024-11-01",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "AMZN",
+    "filing_date": "2024-08-02",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "AMZN",
+    "filing_date": "2024-05-01",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "META",
+    "filing_date": "2025-10-30",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "META",
+    "filing_date": "2025-07-31",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "META",
+    "filing_date": "2025-05-01",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "META",
+    "filing_date": "2024-10-31",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "META",
+    "filing_date": "2024-08-01",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "META",
+    "filing_date": "2024-04-25",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "GOOGL",
+    "filing_date": "2025-10-30",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "GOOGL",
+    "filing_date": "2025-07-24",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "GOOGL",
+    "filing_date": "2025-04-25",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "GOOGL",
+    "filing_date": "2024-10-30",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "GOOGL",
+    "filing_date": "2024-07-24",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "GOOGL",
+    "filing_date": "2024-04-26",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "GOOG",
+    "filing_date": "2025-10-30",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "GOOG",
+    "filing_date": "2025-07-24",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "GOOG",
+    "filing_date": "2025-04-25",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "GOOG",
+    "filing_date": "2024-10-30",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "GOOG",
+    "filing_date": "2024-07-24",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "GOOG",
+    "filing_date": "2024-04-26",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "BRK.B",
+    "filing_date": "2025-11-03",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "BRK.B",
+    "filing_date": "2025-08-04",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "BRK.B",
+    "filing_date": "2025-05-05",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "BRK.B",
+    "filing_date": "2024-11-04",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "BRK.B",
+    "filing_date": "2024-08-05",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "BRK.B",
+    "filing_date": "2024-05-06",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "LLY",
+    "filing_date": "2025-10-30",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "LLY",
+    "filing_date": "2025-08-07",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "LLY",
+    "filing_date": "2025-05-01",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "LLY",
+    "filing_date": "2024-10-30",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "LLY",
+    "filing_date": "2024-08-08",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "LLY",
+    "filing_date": "2024-04-30",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "AVGO",
+    "filing_date": "2025-09-10",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AVGO",
+    "filing_date": "2025-06-11",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AVGO",
+    "filing_date": "2025-03-12",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "AVGO",
+    "filing_date": "2024-09-11",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "AVGO",
+    "filing_date": "2024-06-13",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "AVGO",
+    "filing_date": "2024-03-14",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "JPM",
+    "filing_date": "2025-11-04",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "JPM",
+    "filing_date": "2025-08-05",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "JPM",
+    "filing_date": "2025-05-01",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "JPM",
+    "filing_date": "2024-10-30",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "JPM",
+    "filing_date": "2024-08-02",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "JPM",
+    "filing_date": "2024-05-01",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "TSLA",
+    "filing_date": "2025-10-23",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "TSLA",
+    "filing_date": "2025-07-24",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "TSLA",
+    "filing_date": "2025-04-23",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "TSLA",
+    "filing_date": "2024-10-24",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "TSLA",
+    "filing_date": "2024-07-24",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "TSLA",
+    "filing_date": "2024-04-24",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "UNH",
+    "filing_date": "2025-10-28",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "UNH",
+    "filing_date": "2025-08-11",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "UNH",
+    "filing_date": "2025-05-07",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "UNH",
+    "filing_date": "2024-11-04",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "UNH",
+    "filing_date": "2024-08-09",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "UNH",
+    "filing_date": "2024-05-09",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "XOM",
+    "filing_date": "2025-11-03",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "XOM",
+    "filing_date": "2025-08-04",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "XOM",
+    "filing_date": "2025-05-05",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "XOM",
+    "filing_date": "2024-11-04",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "XOM",
+    "filing_date": "2024-08-05",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "XOM",
+    "filing_date": "2024-04-29",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "V",
+    "filing_date": "2026-01-30",
+    "period": "Q1",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "V",
+    "filing_date": "2025-07-30",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "V",
+    "filing_date": "2025-04-30",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "V",
+    "filing_date": "2025-01-31",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "V",
+    "filing_date": "2024-07-24",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "V",
+    "filing_date": "2024-04-24",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "MA",
+    "filing_date": "2025-10-30",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "MA",
+    "filing_date": "2025-07-31",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "MA",
+    "filing_date": "2025-05-01",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "MA",
+    "filing_date": "2024-10-31",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "MA",
+    "filing_date": "2024-07-31",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "MA",
+    "filing_date": "2024-05-01",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "PG",
+    "filing_date": "2026-01-23",
+    "period": "Q2",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "PG",
+    "filing_date": "2025-10-24",
+    "period": "Q1",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "PG",
+    "filing_date": "2025-04-24",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "PG",
+    "filing_date": "2025-01-22",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "PG",
+    "filing_date": "2024-10-18",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "PG",
+    "filing_date": "2024-04-19",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "COST",
+    "filing_date": "2025-12-17",
+    "period": "Q1",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "COST",
+    "filing_date": "2025-06-05",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "COST",
+    "filing_date": "2024-12-19",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "COST",
+    "filing_date": "2024-03-13",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "JNJ",
+    "filing_date": "2025-10-22",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "JNJ",
+    "filing_date": "2025-07-24",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "JNJ",
+    "filing_date": "2025-04-23",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "JNJ",
+    "filing_date": "2024-10-23",
+    "period": "Q3",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "JNJ",
+    "filing_date": "2024-07-25",
+    "period": "Q2",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "JNJ",
+    "filing_date": "2024-05-01",
+    "period": "Q1",
+    "fiscal_year": "2024"
+  },
+  {
+    "ticker": "HD",
+    "filing_date": "2025-11-25",
+    "period": "Q3",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "HD",
+    "filing_date": "2025-05-28",
+    "period": "Q1",
+    "fiscal_year": "2026"
+  },
+  {
+    "ticker": "HD",
+    "filing_date": "2024-11-19",
+    "period": "Q3",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "HD",
+    "filing_date": "2024-08-20",
+    "period": "Q2",
+    "fiscal_year": "2025"
+  },
+  {
+    "ticker": "HD",
+    "filing_date": "2024-05-21",
+    "period": "Q1",
+    "fiscal_year": "2025"
+  }
+]

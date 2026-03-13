@@ -1,0 +1,17 @@
+============================================================
+  0DTE Prediction Model v2
+============================================================
+
+  Building dataset @ 9:45...
+    490 days, 92 big moves (18.8%)
+    AUC(big)=0.681 AUC(up)=0.717 AUC(dn)=0.592 DirClf=51.1% DirReg=51.9% R²=-0.010
+
+  Building dataset @ 10:00...
+    490 days, 88 big moves (18.0%)
+    AUC(big)=0.671 AUC(up)=0.680 AUC(dn)=0.595 DirClf=51.1% DirReg=50.8% R²=-0.176
+
+  Building dataset @ 10:30...
+    490 days, 72 big moves (14.7%)
+    AUC(big)=0.704 AUC(up)=0.697 AUC(dn)=0.635 DirClf=45.5% DirReg=54.4% R²=-0.098
+
+  Building dataset @ 11:00...

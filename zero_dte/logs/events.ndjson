@@ -1,0 +1,10 @@
+{"event_type": "model_trained", "n_days": 490, "n_big_moves": 61, "n_features": 36, "elapsed_s": 32.6, "ts": "2026-02-25T19:04:23.746296-05:00"}
+{"event_type": "model_trained", "n_days": 490, "n_big_moves": 61, "n_features": 36, "elapsed_s": 26.6, "ts": "2026-02-25T19:05:00.341605-05:00"}
+{"event_type": "trader_initialized", "dry_run": true, "model_days": 490, "tradier_url": "https://sandbox.tradier.com", "ts": "2026-02-25T19:05:00.386563-05:00"}
+{"event_type": "signal", "date": "2026-02-25", "action": "BUY_DIRECTIONAL", "direction": "put", "p_big": 0.8136176134536371, "p_up": 0.01477615038462656, "p_down": 0.2098319269745053, "pred_ret": -0.7094684513395911, "spy_price": 693.08, "features_computed": 39, "ts": "2026-02-25T19:05:11.975673-05:00"}
+{"event_type": "model_trained", "n_days": 490, "n_big_moves": 61, "n_features": 36, "elapsed_s": 25.9, "ts": "2026-02-26T10:24:30.674666-05:00"}
+{"event_type": "trader_initialized", "dry_run": true, "model_days": 490, "tradier_url": "https://sandbox.tradier.com", "ts": "2026-02-26T10:24:30.717856-05:00"}
+{"event_type": "signal", "date": "2026-02-26", "action": "SELL_IC", "p_big": 0.0794291534745116, "p_up": 0.005962922902921894, "p_down": 0.11455664278117988, "pred_ret": -0.5841876214022702, "spy_price": 689.98, "features_computed": 39, "ts": "2026-02-26T10:25:02.550448-05:00"}
+{"event_type": "model_trained", "n_days": 490, "n_big_moves": 61, "n_features": 36, "elapsed_s": 24.7, "ts": "2026-02-26T11:16:22.285736-05:00"}
+{"event_type": "trader_initialized", "dry_run": true, "model_days": 490, "tradier_url": "https://sandbox.tradier.com", "ts": "2026-02-26T11:16:22.325643-05:00"}
+{"event_type": "signal", "date": "2026-02-26", "action": "DEBIT_SPREAD", "direction": "put", "p_big": 0.09995659165314905, "p_up": 0.009111362703464238, "p_down": 0.10045016822207044, "pred_ret": -0.6818858969107713, "spy_price": 687.81, "atm_iv": 0.10284444990314727, "sigma_dollars": 1.6899828380660142, "spread_width": 1, "high_conviction": false, "features_computed": 39, "ts": "2026-02-26T11:16:40.541987-05:00"}
